@@ -1,10 +1,10 @@
 #!/bin/bash
 # Ralph Wiggum for OpenCode: One-click installer
-# Usage: curl -fsSL https://raw.githubusercontent.com/mekari/ralph-opencode/main/install.sh | bash
+# Usage: curl -fsSL https://raw.githubusercontent.com/kevanantha/ralph-opencode/main/install.sh | bash
 
 set -euo pipefail
 
-REPO_RAW="${RALPH_REPO_RAW:-https://raw.githubusercontent.com/mekari/ralph-opencode/main}"
+REPO_RAW="${RALPH_REPO_RAW:-https://raw.githubusercontent.com/kevanantha/ralph-opencode/main}"
 
 echo "======================================================================="
 echo "  Ralph Wiggum Installer (OpenCode)"

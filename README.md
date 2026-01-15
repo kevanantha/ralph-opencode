@@ -18,7 +18,7 @@ LLM context is like memory allocation without `free()`. Once tokens are consumed
 ### Install
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/mekari/ralph-opencode/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/kevanantha/ralph-opencode/main/install.sh | bash
 ```
 
 ### Define Your Task
